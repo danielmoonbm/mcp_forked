@@ -21,6 +21,10 @@ const ICONS = {
   clock: 'FiClock',
   compass: 'FiCompass',
   layers: 'FiLayers',
+  playCircle: 'FiPlayCircle',
+  search: 'FiSearch',
+  code: 'FiCode',
+  shield: 'FiShield',
 };
 
 const COLORS = {

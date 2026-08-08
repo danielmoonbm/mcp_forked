@@ -52,9 +52,9 @@ function circleCluster(slide, opts) {
 async function main() {
   const pres = new pptxgen();
   pres.layout = 'LAYOUT_WIDE'; // 13.3 x 7.5
-  pres.author = 'Education Template';
+  pres.author = 'IT Training Template';
   pres.company = '';
-  pres.title = '교육용 프레젠테이션 템플릿';
+  pres.title = 'IT·신기술 사내교육 템플릿';
 
   const W = 13.333, H = 7.5;
 
@@ -70,16 +70,16 @@ async function main() {
       x: 0.7, y: 0.7, w: 2.55, h: 0.5, rectRadius: 0.25,
       fill: { color: C.orange }, line: { type: 'none' },
     });
-    s.addText('교육자료 · EDUCATION', {
+    s.addText('IT교육 · TECH TRAINING', {
       x: 0.7, y: 0.7, w: 2.55, h: 0.5, fontFace: FONT_BODY, fontSize: 11.5, bold: true,
       color: C.white, align: 'center', valign: 'middle', charSpacing: 1, margin: 0,
     });
 
-    s.addText('배움이 즐거워지는 순간', {
+    s.addText('신기술, 업무에 바로 적용하기', {
       x: 0.7, y: 2.55, w: 9.8, h: 1.5, fontFace: FONT_HEAD, fontSize: 44, bold: true,
       color: C.white, align: 'left', valign: 'top', margin: 0, lineSpacingMultiple: 1.05,
     });
-    s.addText('초등 교사를 위한 밝은 톤 수업자료 템플릿', {
+    s.addText('임직원을 위한 IT·신기술 교육 프로그램', {
       x: 0.7, y: 3.75, w: 9, h: 0.6, fontFace: FONT_BODY, fontSize: 18,
       color: C.tealSoft, align: 'left', margin: 0,
     });
@@ -87,7 +87,7 @@ async function main() {
     s.addShape('line', {
       x: 0.7, y: 6.55, w: 3.4, h: 0, line: { color: C.navySoft, width: 1 },
     });
-    s.addText('2026년 2학기 · 창의융합 수업 설계', {
+    s.addText('2026년 하반기 · IT교육팀 · 사내 기술세미나', {
       x: 0.7, y: 6.65, w: 6, h: 0.4, fontFace: FONT_BODY, fontSize: 12,
       color: C.textMuted, align: 'left', margin: 0,
     });
@@ -98,19 +98,19 @@ async function main() {
     const s = pres.addSlide();
     s.background = { color: C.white };
 
-    s.addText('이 시간에 배울 내용', {
+    s.addText('이 시간에 다룰 내용', {
       x: 0.7, y: 0.55, w: 5.5, h: 0.7, fontFace: FONT_HEAD, fontSize: 30, bold: true,
       color: C.navy, margin: 0,
     });
-    s.addText('학습목표 3가지를 함께 확인해볼까요?', {
+    s.addText('학습목표 3가지를 먼저 확인해볼까요?', {
       x: 0.7, y: 1.2, w: 6, h: 0.45, fontFace: FONT_BODY, fontSize: 14,
       color: C.textMuted, margin: 0,
     });
 
     const items = [
-      { ic: 'book', c: 'orange', t: '개념 이해하기', d: '오늘 배울 핵심 개념과 용어를 예시와 함께 정리합니다.' },
-      { ic: 'chat', c: 'teal', t: '함께 이야기 나누기', d: '모둠 토의를 통해 서로 다른 생각을 비교해봅니다.' },
-      { ic: 'target', c: 'orange', t: '스스로 적용해보기', d: '배운 내용을 활동지에 직접 적용하며 확인합니다.' },
+      { ic: 'book', c: 'orange', t: '핵심 개념 이해하기', d: '생성형 AI의 동작 원리와 핵심 용어를 정리합니다.' },
+      { ic: 'chat', c: 'teal', t: '사례로 감 잡기', d: '실제 업무 적용 사례와 데모를 함께 살펴봅니다.' },
+      { ic: 'target', c: 'orange', t: '업무에 적용해보기', d: '우리 팀 업무에 적용할 아이디어를 실습으로 도출합니다.' },
     ];
     let y = 2.15;
     items.forEach((it, i) => {
@@ -141,7 +141,7 @@ async function main() {
       x: 10.35, y: 5.0, w: 2.3, h: 0.4, fontFace: FONT_BODY, fontSize: 12, bold: true,
       color: C.orangeDark, align: 'center', margin: 0,
     });
-    s.addText('"설명할 수 있으면\n진짜 아는 것"', {
+    s.addText('"써봐야\n내 것이 된다"', {
       x: 10.5, y: 5.4, w: 2.0, h: 1.0, fontFace: FONT_HEAD, fontSize: 13, italic: true,
       color: C.navy, align: 'center', margin: 0, lineSpacingMultiple: 1.15,
     });
@@ -165,11 +165,11 @@ async function main() {
       x: 0.75, y: 3.85, w: 1.5, h: 0.42, fontFace: FONT_BODY, fontSize: 12, bold: true,
       color: C.navy, align: 'center', valign: 'middle', margin: 0,
     });
-    s.addText('광합성이란 무엇일까요?', {
+    s.addText('생성형 AI란 무엇인가?', {
       x: 0.75, y: 4.4, w: 9.5, h: 1.0, fontFace: FONT_HEAD, fontSize: 34, bold: true,
       color: C.white, margin: 0,
     });
-    s.addText('식물이 빛 에너지를 이용해 스스로 양분을 만드는 과정', {
+    s.addText('데이터를 학습해 새로운 콘텐츠를 만들어내는 AI 기술', {
       x: 0.75, y: 5.2, w: 8.5, h: 0.5, fontFace: FONT_BODY, fontSize: 15,
       color: C.tealSoft, margin: 0,
     });
@@ -180,15 +180,15 @@ async function main() {
     const s = pres.addSlide();
     s.background = { color: C.white };
 
-    s.addText('광합성의 3가지 재료', {
-      x: 0.7, y: 0.55, w: 7, h: 0.7, fontFace: FONT_HEAD, fontSize: 28, bold: true,
+    s.addText('생성형 AI를 움직이는 3가지 요소', {
+      x: 0.7, y: 0.55, w: 7, h: 0.7, fontFace: FONT_HEAD, fontSize: 26, bold: true,
       color: C.navy, margin: 0,
     });
 
     const bullets = [
-      { t: '햇빛', d: '엽록체가 흡수하는 빛 에너지, 광합성의 시작점입니다.' },
-      { t: '이산화탄소', d: '잎의 기공을 통해 공기 중에서 흡수합니다.' },
-      { t: '물', d: '뿌리가 흡수해 줄기를 통해 잎까지 이동합니다.' },
+      { t: '대규모 언어모델(LLM)', d: '방대한 텍스트로 학습해 언어의 패턴을 이해합니다.' },
+      { t: '프롬프트', d: '모델에게 전달하는 지시문으로, 결과 품질을 좌우합니다.' },
+      { t: '파인튜닝 / RAG', d: '우리 회사 데이터를 더해 답변의 정확도를 높입니다.' },
     ];
     let y = 1.75;
     bullets.forEach((b) => {
@@ -205,7 +205,7 @@ async function main() {
       y += 0.95;
     });
 
-    s.addText('식물이 만든 산소는 우리가 숨 쉬는 공기가 되고,\n만들어진 포도당은 식물의 에너지원이 됩니다.', {
+    s.addText('결과물은 완벽하지 않습니다.\n항상 사람이 검증하는 과정이 필요합니다.', {
       x: 0.7, y: 5.3, w: 6.0, h: 1.3, fontFace: FONT_BODY, fontSize: 13, italic: true,
       color: C.orangeDark, margin: 0, lineSpacingMultiple: 1.3,
     });
@@ -217,7 +217,7 @@ async function main() {
       shadow: { type: 'outer', color: '000000', opacity: 0.18, blur: 12, offset: 4, angle: 90 },
     });
     s.addImage({ data: icon('layers', 'white'), x: 9.55, y: 1.35, w: 0.9, h: 0.9 });
-    s.addText('빛 + 이산화탄소 + 물\n↓\n포도당 + 산소', {
+    s.addText('데이터 + 모델 + 프롬프트\n↓\n결과물(초안)', {
       x: 7.75, y: 2.55, w: 4.5, h: 1.6, fontFace: FONT_HEAD, fontSize: 20, bold: true,
       color: C.white, align: 'center', margin: 0, lineSpacingMultiple: 1.4,
     });
@@ -225,11 +225,11 @@ async function main() {
       x: 7.85, y: 4.6, w: 4.3, h: 1.9, rectRadius: 0.15,
       fill: { color: C.navy, transparency: 15 }, line: { type: 'none' },
     });
-    s.addText('선생님 TIP', {
+    s.addText('실무 TIP', {
       x: 8.1, y: 4.78, w: 3.8, h: 0.35, fontFace: FONT_BODY, fontSize: 12, bold: true,
       color: C.orange, margin: 0,
     });
-    s.addText('화살표 반응식을 칠판에 함께 쓰며\n각 재료를 손으로 짚어 설명하면\n암기가 아닌 이해로 이어집니다.', {
+    s.addText('프롬프트에 배경, 목적, 원하는 형식을\n구체적으로 적을수록\n결과물의 품질이 올라갑니다.', {
       x: 8.1, y: 5.15, w: 3.8, h: 1.3, fontFace: FONT_BODY, fontSize: 12,
       color: C.white, margin: 0, lineSpacingMultiple: 1.25,
     });
@@ -240,19 +240,19 @@ async function main() {
     const s = pres.addSlide();
     s.background = { color: C.white };
 
-    s.addText('수업 진행 순서', {
+    s.addText('교육 진행 순서', {
       x: 0.7, y: 0.55, w: 7, h: 0.7, fontFace: FONT_HEAD, fontSize: 28, bold: true,
       color: C.navy, margin: 0,
     });
-    s.addText('총 4단계로 45분 수업을 진행합니다', {
+    s.addText('총 4단계로 60분 세션을 진행합니다', {
       x: 0.7, y: 1.2, w: 7, h: 0.4, fontFace: FONT_BODY, fontSize: 13, color: C.textMuted, margin: 0,
     });
 
     const steps = [
-      { ic: 'zap', t: '① 동기유발', m: '5분', d: '실생활 사진으로\n호기심 자극하기' },
-      { ic: 'book', t: '② 개념설명', m: '15분', d: '핵심 개념을\n예시로 설명하기' },
-      { ic: 'users', t: '③ 모둠활동', m: '15분', d: '활동지로\n직접 탐구하기' },
-      { ic: 'check', t: '④ 정리평가', m: '10분', d: '배운 내용\n확인 퀴즈' },
+      { ic: 'zap', t: '① 도입', m: '5분', d: '왜 지금\n생성형 AI인가' },
+      { ic: 'book', t: '② 개념설명', m: '15분', d: '핵심 원리와\n용어 정리' },
+      { ic: 'playCircle', t: '③ 라이브 데모', m: '15분', d: '실제 업무 사례\n시연 보기' },
+      { ic: 'users', t: '④ 실습&Q&A', m: '25분', d: '직접 활용해보고\n질문하기' },
     ];
     const colW = 2.75, gap = 0.35, startX = 0.7, cy = 2.6;
     steps.forEach((st, i) => {
@@ -285,7 +285,7 @@ async function main() {
       x: 0.7, y: 6.35, w: 11.9, h: 0.65, rectRadius: 0.12,
       fill: { color: C.gray }, line: { type: 'none' },
     });
-    s.addText('준비물: 활동지, 색연필, 모둠별 태블릿', {
+    s.addText('준비물: 사내 계정 로그인, 노트북, 업무 사례 아이디어', {
       x: 1.0, y: 6.35, w: 11.3, h: 0.65, fontFace: FONT_BODY, fontSize: 12,
       color: C.navy, valign: 'middle', margin: 0,
     });
@@ -296,19 +296,19 @@ async function main() {
     const s = pres.addSlide();
     s.background = { color: C.white };
 
-    s.addText('광합성 vs 호흡', {
+    s.addText('생성형 AI vs RPA', {
       x: 0.7, y: 0.55, w: 7, h: 0.7, fontFace: FONT_HEAD, fontSize: 28, bold: true,
       color: C.navy, margin: 0,
     });
-    s.addText('헷갈리기 쉬운 두 과정을 비교해봅시다', {
+    s.addText('헷갈리기 쉬운 두 자동화 기술을 비교해봅시다', {
       x: 0.7, y: 1.2, w: 7, h: 0.4, fontFace: FONT_BODY, fontSize: 13, color: C.textMuted, margin: 0,
     });
 
     const cards = [
-      { title: '광합성', bg: C.orangeSoft, tcol: C.orangeDark, ic: 'target',
-        rows: ['장소: 엽록체', '시간: 낮 (빛 있을 때)', '산소 방출', '포도당 생성'] },
-      { title: '호흡', bg: C.tealSoft, tcol: '1E7A6C', ic: 'flag',
-        rows: ['장소: 미토콘드리아', '시간: 하루 종일', '산소 흡수', '에너지 생성'] },
+      { title: '생성형 AI', bg: C.orangeSoft, tcol: C.orangeDark, ic: 'target',
+        rows: ['방식: 학습 기반 생성', '입력: 자연어 프롬프트', '결과: 매번 달라질 수 있음', '강점: 비정형 업무 처리'] },
+      { title: 'RPA', bg: C.tealSoft, tcol: '1E7A6C', ic: 'flag',
+        rows: ['방식: 규칙 기반 자동화', '입력: 정해진 시나리오', '결과: 항상 동일함', '강점: 반복 업무 처리'] },
     ];
     const cw = 5.75, ch = 4.7, gap = 0.4, startX = 0.7, cy = 1.95;
     cards.forEach((c, i) => {
@@ -341,15 +341,15 @@ async function main() {
     s.background = { color: C.navy };
     circleCluster(s, { cx: 0.9, cy: 0.9, colors: [C.orange, C.teal], seed: 5 });
 
-    s.addText('핵심 수치로 보는 오늘의 학습', {
+    s.addText('핵심 수치로 보는 오늘의 세션', {
       x: 0.7, y: 0.6, w: 9, h: 0.7, fontFace: FONT_HEAD, fontSize: 28, bold: true,
       color: C.white, margin: 0,
     });
 
     const stats = [
-      { n: '3', u: '가지', l: '광합성의 필수 재료', c: C.orange },
-      { n: '90', u: '%', l: '식물 산소 생산 기여도', c: C.teal },
-      { n: '24', u: '시간', l: '쉬지 않는 식물의 호흡', c: C.orange },
+      { n: '4', u: '단계', l: '교육 진행 단계', c: C.orange },
+      { n: '3', u: '가지', l: '생성형 AI 핵심 구성 요소', c: C.teal },
+      { n: '60', u: '분', l: '오늘 세션 러닝타임', c: C.orange },
     ];
     const cw = 3.6, gap = 0.45, startX = 0.7, cy = 2.2;
     stats.forEach((st, i) => {
@@ -383,18 +383,18 @@ async function main() {
       color: C.orange, valign: 'middle', margin: 0, charSpacing: 1,
     });
 
-    s.addText('“사막에서 자라는 선인장은\n어떻게 물 없이도 광합성을 계속할 수 있을까?”', {
-      x: 0.7, y: 2.1, w: 10.5, h: 2.2, fontFace: FONT_HEAD, fontSize: 30, italic: true, bold: true,
+    s.addText('“우리 팀 업무 중에\n생성형 AI로 초안을 만들 수 있는 일은 무엇일까?”', {
+      x: 0.7, y: 2.1, w: 10.5, h: 2.2, fontFace: FONT_HEAD, fontSize: 28, italic: true, bold: true,
       color: C.white, margin: 0, lineSpacingMultiple: 1.3,
     });
 
-    s.addText('짝과 함께 30초 동안 이야기 나눈 뒤, 두 팀을 무작위로 골라 발표해봅시다.', {
+    s.addText('옆 동료와 1분간 이야기 나눈 뒤, 두 팀을 무작위로 골라 발표해봅시다.', {
       x: 0.7, y: 4.7, w: 8.5, h: 0.5, fontFace: FONT_BODY, fontSize: 14,
       color: C.tealSoft, margin: 0,
     });
 
     s.addShape('roundRect', { x: 0.7, y: 5.55, w: 2.1, h: 0.55, rectRadius: 0.27, fill: { color: C.orange }, line: { type: 'none' } });
-    s.addText('짝 토의 · 30초', {
+    s.addText('동료 토의 · 1분', {
       x: 0.7, y: 5.55, w: 2.1, h: 0.55, fontFace: FONT_BODY, fontSize: 12, bold: true,
       color: C.navy, align: 'center', valign: 'middle', margin: 0,
     });
@@ -405,19 +405,19 @@ async function main() {
     const s = pres.addSlide();
     s.background = { color: C.white };
 
-    s.addText('모둠 활동: 우리 반 식물 관찰 일지', {
+    s.addText('실습: 업무 자동화 아이디어 발굴', {
       x: 0.7, y: 0.55, w: 10, h: 0.7, fontFace: FONT_HEAD, fontSize: 26, bold: true,
       color: C.navy, margin: 0,
     });
-    s.addText('4인 1모둠, 활동 시간 15분', {
+    s.addText('4인 1팀, 실습 시간 25분', {
       x: 0.7, y: 1.2, w: 7, h: 0.4, fontFace: FONT_BODY, fontSize: 13, color: C.textMuted, margin: 0,
     });
 
     const cards = [
-      { ic: 'edit', t: '① 관찰하기', d: '화분의 잎 색깔과 크기 변화를 기록지에 적습니다.' },
-      { ic: 'chart', t: '② 측정하기', d: '자를 이용해 줄기 길이를 매일 같은 시간에 측정합니다.' },
-      { ic: 'clock', t: '③ 예측하기', d: '일주일 뒤 잎의 상태를 그림으로 예상해봅니다.' },
-      { ic: 'users', t: '④ 발표하기', d: '모둠별 관찰 결과를 1분 안에 요약해 발표합니다.' },
+      { ic: 'search', t: '① 문제 정의', d: '우리 팀에서 반복적이고 시간이 오래 걸리는 업무를 하나 고릅니다.' },
+      { ic: 'code', t: '② 프롬프트 설계', d: '선택한 업무를 처리할 프롬프트를 직접 작성해봅니다.' },
+      { ic: 'shield', t: '③ 결과 검증', d: '생성된 결과물에서 틀리거나 어색한 부분을 찾아 수정합니다.' },
+      { ic: 'users', t: '④ 발표하기', d: '팀별 결과물과 배운 점을 1분 안에 요약해 발표합니다.' },
     ];
     const cw = 5.75, ch = 2.1, gapX = 0.4, gapY = 0.35, startX = 0.7, startY = 2.05;
     cards.forEach((c, i) => {
@@ -454,16 +454,16 @@ async function main() {
       color: C.white, align: 'center', valign: 'middle', margin: 0,
     });
 
-    s.addText('광합성 결과 만들어지는 두 가지 물질은?', {
+    s.addText('클라우드 서비스 모델 중 인프라만 제공하는 것은?', {
       x: 0.7, y: 1.45, w: 11, h: 1.0, fontFace: FONT_HEAD, fontSize: 26, bold: true,
       color: C.navy, margin: 0,
     });
 
     const options = [
-      { k: 'A', t: '이산화탄소, 물', correct: false },
-      { k: 'B', t: '포도당, 산소', correct: true },
-      { k: 'C', t: '질소, 수소', correct: false },
-      { k: 'D', t: '물, 산소', correct: false },
+      { k: 'A', t: 'SaaS', correct: false },
+      { k: 'B', t: 'PaaS', correct: false },
+      { k: 'C', t: 'IaaS', correct: true },
+      { k: 'D', t: 'FaaS', correct: false },
     ];
     const cw = 5.75, ch = 1.0, gapX = 0.4, gapY = 0.35, startX = 0.7, startY = 2.85;
     options.forEach((o, i) => {
@@ -486,7 +486,7 @@ async function main() {
       }
     });
 
-    s.addText('정답: B  |  빛 에너지로 물과 이산화탄소를 결합해 포도당과 산소를 만듭니다.', {
+    s.addText('정답: C  |  IaaS는 서버·스토리지·네트워크 같은 인프라를 제공하고, 그 위의 운영체제와 앱은 사용자가 직접 관리합니다.', {
       x: 0.7, y: 5.85, w: 11.5, h: 0.5, fontFace: FONT_BODY, fontSize: 12.5, italic: true,
       color: C.orangeDark, margin: 0,
     });
@@ -503,19 +503,19 @@ async function main() {
       x: 0, y: 2.5, w: W, h: 1.3, fontFace: FONT_HEAD, fontSize: 48, bold: true,
       color: C.white, align: 'center', margin: 0,
     });
-    s.addText('다음 시간에는 "식물의 호흡과 증산작용"을 배워봅니다', {
+    s.addText('다음 시간에는 "사내 데이터로 나만의 AI 어시스턴트 만들기"를 다룹니다', {
       x: 0, y: 3.7, w: W, h: 0.5, fontFace: FONT_BODY, fontSize: 15,
       color: C.tealSoft, align: 'center', margin: 0,
     });
 
-    s.addImage({ data: icon('mail', 'orange'), x: 5.55, y: 4.7, w: 0.4, h: 0.4 });
-    s.addText('teacher@school.kr    ·    3학년 2반 과학 수업', {
-      x: 6.05, y: 4.7, w: 5, h: 0.4, fontFace: FONT_BODY, fontSize: 12,
+    s.addImage({ data: icon('mail', 'orange'), x: 5.0, y: 4.7, w: 0.4, h: 0.4 });
+    s.addText('it-edu@company.kr    ·    IT교육팀', {
+      x: 5.5, y: 4.7, w: 3.8, h: 0.4, fontFace: FONT_BODY, fontSize: 12,
       color: C.textMuted, valign: 'middle', margin: 0,
     });
   }
 
-  const outPath = path.join(__dirname, 'education-template.pptx');
+  const outPath = path.join(__dirname, 'it-tech-training-template.pptx');
   await pres.writeFile({ fileName: outPath });
   console.log('wrote', outPath);
 }

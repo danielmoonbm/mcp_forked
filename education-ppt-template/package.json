@@ -2,7 +2,7 @@
   "name": "education-ppt-template",
   "version": "1.0.0",
   "private": true,
-  "description": "밝은 톤 교육용 파워포인트 템플릿 생성기",
+  "description": "밝은 톤 사내 IT·신기술 교육용 파워포인트 템플릿 생성기",
   "scripts": {
     "icons": "node gen_icons.js",
     "build": "node build.js"
